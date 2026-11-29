@@ -41,7 +41,6 @@ pyarrow==26.0.0
 pyasn1==0.6.4
 pyasn1_modules==0.4.2
 PyAudio==0.2.14
-PyAutoGUI==0.9.54
 pycparser==3.0
 pydantic==2.13.5
 pydantic_core==2.46.5
@@ -51,7 +50,6 @@ PyMonCtl==0.92
 PyMsgBox==2.0.1
 PyOpenGL==3.1.10
 pyperclip==1.11.0
-pypiwin32==223
 PyQt6==6.12.0
 PyQt6-Qt6==6.12.0
 PyQt6_sip==13.13.0
@@ -63,7 +61,6 @@ python-dotenv==1.2.4
 python-multipart==0.0.32
 pyttsx3==2.99
 pytweening==1.2.0
-pywin32==312
 PyWinBox==0.7
 PyWinCtl==0.4.1
 redis==8.1.0
