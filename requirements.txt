@@ -40,7 +40,6 @@ protobuf==7.36.2
 pyarrow==26.0.0
 pyasn1==0.6.4
 pyasn1_modules==0.4.2
-PyAudio==0.2.14
 pycparser==3.0
 pydantic==2.13.5
 pydantic_core==2.46.5
@@ -50,9 +49,6 @@ PyMonCtl==0.92
 PyMsgBox==2.0.1
 PyOpenGL==3.1.10
 pyperclip==1.11.0
-PyQt6==6.12.0
-PyQt6-Qt6==6.12.0
-PyQt6_sip==13.13.0
 PyRect==0.2.0
 PyScreeze==1.0.1
 pyserial==3.5
