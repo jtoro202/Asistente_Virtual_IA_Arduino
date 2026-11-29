@@ -1,5 +1,4 @@
 PyAutoGUI==0.9.54
-pypiwin32
 pyserial==3.5
 python-dotenv
 python-multipart
