@@ -1,3 +1,4 @@
+PyAutoGUI
 bs4
 google-auth
 google-genai
