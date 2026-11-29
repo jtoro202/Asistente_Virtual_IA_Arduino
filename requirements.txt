@@ -1,3 +1,4 @@
+MouseInfo
 PyAutoGUI
 bs4
 google-auth
