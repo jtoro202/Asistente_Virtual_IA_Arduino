@@ -23,8 +23,8 @@ h11==0.16.0
 httpcore
 httpx
 idna
-pypiwin32
-pywin32
+pypiwin32==223
+pywin32==312
 itsdangerous
 Jinja2
 jsonschema
