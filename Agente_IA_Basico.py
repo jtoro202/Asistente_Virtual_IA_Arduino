@@ -1,6 +1,5 @@
 # Para ejecutar: streamlit run Agente_IA_Avatar_Voz_1.0.py
 import requests
-import pyautogui
 import serial
 import streamlit as st
 import speech_recognition as sr
