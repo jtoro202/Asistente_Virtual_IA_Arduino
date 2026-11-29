@@ -1,4 +1,4 @@
-
+PyAutoGUI==0.9.54
 python-dotenv
 python-multipart
 pyttsx3
