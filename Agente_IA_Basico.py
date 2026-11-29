@@ -48,7 +48,7 @@ if "arduino" not in st.session_state:
         # Se abre una SOLA vez para toda la sesión de Streamlit
         # Reemplaza 'COM6' por tu puerto real si cambia
         ser = serial.Serial()
-        ser.port = 'COM6'
+        ser.port = '/dev/ttyACM0'
         ser.baudrate = 9600
         ser.dsrdtr = True  # Evita el reinicio por hardware en la apertura
         ser.open()      
