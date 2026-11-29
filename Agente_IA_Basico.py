@@ -358,7 +358,7 @@ with col1:
     st.subheader("Asistente Virtual")
 
 # --- SECCIÓN DEL AVATAR ---
-AVATAR_ESTATICO = "img\\eva_1.png"
+AVATAR_ESTATICO = "\\Asistente_Virtual_IA_Arduino\\img\\eva_1.png"
 AVATAR_HABLANDO = "img\\eva_2.png"
 
 
