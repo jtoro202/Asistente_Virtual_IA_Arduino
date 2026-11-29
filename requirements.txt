@@ -20,3 +20,5 @@ SpeechRecognition
 streamlit
 urllib3
 websockets
+pillow
+Pyaudio
