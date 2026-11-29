@@ -1,5 +1,8 @@
 MouseInfo
 PyAutoGUI
+PyScreeze
+PyMsgBox
+pytweening
 bs4
 google-auth
 google-genai
